@@ -41,19 +41,6 @@ freertos_sensor_project
 │   ├── main.c
 │   └── FreeRTOSConfig.h
 │
-├── FreeRTOS
-│   ├── include
-│   │   ├── FreeRTOS.h
-│   │   ├── task.h
-│   │   ├── queue.h
-│   │   ├── list.h
-│   │   ├── projdefs.h
-│   │   └── portable.h
-│   │
-│   ├── tasks.c
-│   ├── queue.c
-│   └── list.c
-│
 ├── Makefile
 └── README.md
 ```
